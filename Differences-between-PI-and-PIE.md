@@ -5,7 +5,7 @@
 | alpha, beta      	| table of values depending on p                        	| They are knobs that don't change with P                                     	|
 | DQ_Threshold     	| paper - 10KB, RFC - 16 KB                             	|  -                                                                          	|
 | ref_q_delay      	| paper - 20ms, RFC - 15ms                              	| Experiments section says 200 packets                                        	|
-| curr_q_delay     	| Little's Law                                          	| Not given                                                                   	|
+| curr_q_delay     	| curr_q_len / avg_dep_rate                             	| Not given                                                                   	|
 | avg_dq_rate      	| avg_dq_rate = (1-w)*avg_dq_rate + w*(current_dq_rate) 	| -                                                                           	|
 | w                	| paper - 0.5, RFC - 0.125                              	| -                                                                           	|
 | current_dq_rate  	| current_dq_rate  = dq_count / dq_time                 	| -                                                                           	|
