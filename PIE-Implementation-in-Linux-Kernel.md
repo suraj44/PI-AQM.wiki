@@ -75,8 +75,13 @@ static void pie_vars_init(struct pie_vars *vars)
 }
 ```
  - PI doesn't need `burst_time`
+### `drop_early`
+```c
+static bool drop_early(struct Qdisc *sch, u32 packet_size)
+``` 
+> Performs the dropping operation based on if burst allowance is available and by comparing current queue delay to a random number that is generated
 
- 
+
 ### `pie_qdisc_enqueue`
  ```c
  static int pie_qdisc_enqueue(struct sk_buff *skb, struct Qdisc *sch,
