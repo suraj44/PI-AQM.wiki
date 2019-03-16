@@ -310,7 +310,7 @@ static void calculate_probability(struct Qdisc *sch)
 	q->vars.qdelay = qdelay;
 	q->vars.qlen_old = qlen;
 ```
- - This is there in the RFC. It's decaying the probability exponentially if the qdelay is 0 and stable.
+ - This is there in the RFC. It's decaying the probability exponentially if the qdelay is 0 and stable, aka, during idle periods. P = 0.98*P every tupdate instance that the queue is empty 
 
 ```c
 	/* We restart the measurement cycle if the following conditions are met
