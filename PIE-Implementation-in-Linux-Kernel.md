@@ -107,6 +107,7 @@ static int pie_change(struct Qdisc *sch, struct nlattr *opt,
 ```
 
 > What is this and why?
+> Understood that netlink is used as a means for inter process communication, specifically between userspace and kernel space processes and the parameters specified in this policy are the payload in these interprocess messages. But why are things like alpha, beta, tupdate etc being sent to(from?) the kernel space?
 
 ### `pie_process_dequeue`
 ```c
